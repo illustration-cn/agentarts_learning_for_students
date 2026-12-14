@@ -1,0 +1,121 @@
+[
+  {
+    "id": "kp21_01",
+    "name": "一元二次方程的定义",
+    "section": "21.1",
+    "description": "只含一个未知数，整理后未知数最高次数为2的整式方程。",
+    "importance": 1
+  },
+  {
+    "id": "kp21_02",
+    "name": "一元二次方程的一般形式",
+    "section": "21.1",
+    "description": "ax²+bx+c=0，其中a≠0。",
+    "importance": 1
+  },
+  {
+    "id": "kp21_03",
+    "name": "二次项系数、一次项系数与常数项",
+    "section": "21.1",
+    "description": "方程整理为一般形式后识别a、b、c，并保留符号。",
+    "importance": 0.95
+  },
+  {
+    "id": "kp21_04",
+    "name": "方程的根",
+    "section": "21.1",
+    "description": "使方程左右两边相等的未知数值。",
+    "importance": 0.9
+  },
+  {
+    "id": "kp21_05",
+    "name": "直接开平方法",
+    "section": "21.2.1",
+    "description": "将方程化为x²=p或(x-h)²=p后求解。",
+    "importance": 0.9
+  },
+  {
+    "id": "kp21_06",
+    "name": "配方法",
+    "section": "21.2.1",
+    "description": "通过配成完全平方形式求解一元二次方程。",
+    "importance": 0.95
+  },
+  {
+    "id": "kp21_07",
+    "name": "公式法",
+    "section": "21.2.2",
+    "description": "使用求根公式求解一般形式的一元二次方程。",
+    "importance": 1
+  },
+  {
+    "id": "kp21_08",
+    "name": "根的判别式",
+    "section": "21.2.2",
+    "description": "利用Δ=b²-4ac判断实数根的个数。",
+    "importance": 1
+  },
+  {
+    "id": "kp21_09",
+    "name": "因式分解法",
+    "section": "21.2.3",
+    "description": "把方程一边化为两个一次因式乘积，利用零因式性质求根。",
+    "importance": 1
+  },
+  {
+    "id": "kp21_10",
+    "name": "根与系数的关系",
+    "section": "21.2.4",
+    "description": "x₁+x₂=-b/a，x₁x₂=c/a。",
+    "importance": 0.95
+  },
+  {
+    "id": "kp21_11",
+    "name": "解法选择",
+    "section": "21.2",
+    "description": "根据方程结构选择直接开平、配方、公式或因式分解。",
+    "importance": 0.9
+  },
+  {
+    "id": "kp21_12",
+    "name": "由实际问题建立方程",
+    "section": "21.3",
+    "description": "识别未知量和等量关系并建立一元二次方程。",
+    "importance": 1
+  },
+  {
+    "id": "kp21_13",
+    "name": "面积与几何模型",
+    "section": "21.3",
+    "description": "利用长、宽、面积等几何关系建模。",
+    "importance": 0.85
+  },
+  {
+    "id": "kp21_14",
+    "name": "增长率模型",
+    "section": "21.3",
+    "description": "使用a(1+x)ⁿ表示连续增长，建立方程。",
+    "importance": 0.9
+  },
+  {
+    "id": "kp21_15",
+    "name": "数量与排列模型",
+    "section": "21.3",
+    "description": "利用握手、比赛、排列数量等关系建立方程。",
+    "importance": 0.8
+  },
+  {
+    "id": "kp21_16",
+    "name": "实际根的检验与取舍",
+    "section": "21.3",
+    "description": "结合非负性、范围和题意舍去不合实际的根。",
+    "importance": 0.95
+  },
+  {
+    "id": "kp21_17",
+    "name": "换元思想",
+    "section": "21.2",
+    "description": "把重复出现的整体设为新未知数以简化方程。",
+    "importance": 0.65
+  }
+]

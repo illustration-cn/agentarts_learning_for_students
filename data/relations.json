@@ -1,0 +1,102 @@
+[
+  {
+    "source": "kp21_01",
+    "target": "kp21_02",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_02",
+    "target": "kp21_03",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_02",
+    "target": "kp21_04",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_04",
+    "target": "kp21_05",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_02",
+    "target": "kp21_06",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_03",
+    "target": "kp21_07",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_03",
+    "target": "kp21_08",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_04",
+    "target": "kp21_09",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_03",
+    "target": "kp21_10",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_05",
+    "target": "kp21_11",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_06",
+    "target": "kp21_11",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_07",
+    "target": "kp21_11",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_09",
+    "target": "kp21_11",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_01",
+    "target": "kp21_12",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_12",
+    "target": "kp21_13",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_12",
+    "target": "kp21_14",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_12",
+    "target": "kp21_15",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_11",
+    "target": "kp21_16",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_12",
+    "target": "kp21_16",
+    "type": "prerequisite"
+  },
+  {
+    "source": "kp21_11",
+    "target": "kp21_17",
+    "type": "related"
+  }
+]

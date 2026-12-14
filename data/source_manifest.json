@@ -1,0 +1,21 @@
+{
+  "extraction_scope": "教材全册目录 + 第二十一章详细知识结构 + 演示题库",
+  "textbook": {
+    "file": "义务教育教科书·数学九年级上册·人教版 (...) (z-l.pdf",
+    "pages_total": 161,
+    "used_pages": [
+      "PDF 3-7（导引、目录、第二十一章章首）",
+      "教材印刷页2-25对应章节结构"
+    ]
+  },
+  "exercise_book": {
+    "file": "理想树 2020版 初中必刷题 数学九年级上册 RJ 人教版 ...pdf",
+    "pages_total": 116,
+    "used_pages": [
+      "PDF 7（目录）",
+      "PDF 9-10（21.1知识点与题型结构）"
+    ]
+  },
+  "copyright_note": "原始PDF不随项目分发；题库为依据知识结构重新编写的演示题，保留来源类型和人工复核状态。",
+  "review_status": "demo-curated-needs-subject-matter-review"
+}

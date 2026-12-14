@@ -1,0 +1,445 @@
+[
+  {
+    "id": "q001",
+    "stem": "下列方程中，属于一元二次方程的是？",
+    "options": [
+      "A. 2x+3=0",
+      "B. x²-4x+1=0",
+      "C. 1/x+x=2",
+      "D. x+y=3"
+    ],
+    "answer": "B",
+    "difficulty": 0.2,
+    "knowledge_point_ids": [
+      "kp21_01"
+    ],
+    "explanation": "只有B整理后是只含一个未知数、最高次数为2的整式方程。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q002",
+    "stem": "方程3x²-5x+2=0的一次项系数是？",
+    "options": [
+      "A. 3",
+      "B. 5",
+      "C. -5",
+      "D. 2"
+    ],
+    "answer": "C",
+    "difficulty": 0.2,
+    "knowledge_point_ids": [
+      "kp21_02",
+      "kp21_03"
+    ],
+    "explanation": "一般形式中一次项为-5x，因此b=-5。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q003",
+    "stem": "将2x(x-1)=3化为一般形式，正确的是？",
+    "options": [
+      "A. 2x²-2x-3=0",
+      "B. 2x²-2x+3=0",
+      "C. 2x²-x-3=0",
+      "D. x²-x-3=0"
+    ],
+    "answer": "A",
+    "difficulty": 0.3,
+    "knowledge_point_ids": [
+      "kp21_02",
+      "kp21_03"
+    ],
+    "explanation": "展开并移项得到2x²-2x-3=0。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q004",
+    "stem": "x=2是否是方程x²-3x+2=0的根？",
+    "options": [
+      "A. 是",
+      "B. 否",
+      "C. 无法判断",
+      "D. 仅x=-2是根"
+    ],
+    "answer": "A",
+    "difficulty": 0.2,
+    "knowledge_point_ids": [
+      "kp21_04"
+    ],
+    "explanation": "代入得4-6+2=0。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q005",
+    "stem": "方程x²=49的解是？",
+    "options": [
+      "A. x=7",
+      "B. x=-7",
+      "C. x=±7",
+      "D. x=49"
+    ],
+    "answer": "C",
+    "difficulty": 0.25,
+    "knowledge_point_ids": [
+      "kp21_05"
+    ],
+    "explanation": "平方等于49的实数有7和-7。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q006",
+    "stem": "方程(x-3)²=16的解是？",
+    "options": [
+      "A. 7和-1",
+      "B. 7和1",
+      "C. 4和-4",
+      "D. 3和16"
+    ],
+    "answer": "A",
+    "difficulty": 0.35,
+    "knowledge_point_ids": [
+      "kp21_05"
+    ],
+    "explanation": "x-3=±4，所以x=7或-1。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q007",
+    "stem": "把x²+6x配成完全平方，需要在两边同时加上？",
+    "options": [
+      "A. 3",
+      "B. 6",
+      "C. 9",
+      "D. 36"
+    ],
+    "answer": "C",
+    "difficulty": 0.35,
+    "knowledge_point_ids": [
+      "kp21_06"
+    ],
+    "explanation": "一次项系数一半的平方为(6/2)²=9。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q008",
+    "stem": "用配方法解x²-4x-5=0，配方后正确的是？",
+    "options": [
+      "A. (x-2)²=9",
+      "B. (x+2)²=9",
+      "C. (x-4)²=5",
+      "D. (x-2)²=5"
+    ],
+    "answer": "A",
+    "difficulty": 0.45,
+    "knowledge_point_ids": [
+      "kp21_06"
+    ],
+    "explanation": "x²-4x=5，两边加4得到(x-2)²=9。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q009",
+    "stem": "一元二次方程ax²+bx+c=0的求根公式适用的条件是？",
+    "options": [
+      "A. a=0",
+      "B. a≠0且Δ≥0",
+      "C. b=0",
+      "D. c=0"
+    ],
+    "answer": "B",
+    "difficulty": 0.35,
+    "knowledge_point_ids": [
+      "kp21_07",
+      "kp21_08"
+    ],
+    "explanation": "一元二次要求a≠0；求实数根还需Δ≥0。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q010",
+    "stem": "方程x²-5x+6=0的判别式为？",
+    "options": [
+      "A. 1",
+      "B. -1",
+      "C. 25",
+      "D. 49"
+    ],
+    "answer": "A",
+    "difficulty": 0.3,
+    "knowledge_point_ids": [
+      "kp21_08",
+      "kp21_03"
+    ],
+    "explanation": "Δ=(-5)²-4×1×6=1。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q011",
+    "stem": "方程2x²+2x+5=0的实数根个数是？",
+    "options": [
+      "A. 0",
+      "B. 1",
+      "C. 2",
+      "D. 无法判断"
+    ],
+    "answer": "A",
+    "difficulty": 0.4,
+    "knowledge_point_ids": [
+      "kp21_08"
+    ],
+    "explanation": "Δ=2²-4×2×5<0，没有实数根。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q012",
+    "stem": "方程x²-6x+9=0的实数根个数是？",
+    "options": [
+      "A. 0",
+      "B. 1（两个相等实根）",
+      "C. 2个不等实根",
+      "D. 3"
+    ],
+    "answer": "B",
+    "difficulty": 0.35,
+    "knowledge_point_ids": [
+      "kp21_08"
+    ],
+    "explanation": "Δ=36-36=0。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q013",
+    "stem": "方程x²-7x+12=0因式分解正确的是？",
+    "options": [
+      "A. (x-3)(x-4)=0",
+      "B. (x+3)(x+4)=0",
+      "C. (x-2)(x-6)=0",
+      "D. (x-1)(x-12)=0"
+    ],
+    "answer": "A",
+    "difficulty": 0.35,
+    "knowledge_point_ids": [
+      "kp21_09"
+    ],
+    "explanation": "两数和为7、积为12，取3和4。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q014",
+    "stem": "方程x(x-5)=0的解是？",
+    "options": [
+      "A. 0",
+      "B. 5",
+      "C. 0或5",
+      "D. -5或0"
+    ],
+    "answer": "C",
+    "difficulty": 0.2,
+    "knowledge_point_ids": [
+      "kp21_09"
+    ],
+    "explanation": "零因式性质给出x=0或x-5=0。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q015",
+    "stem": "已知x₁、x₂是x²-8x+3=0的两根，则x₁+x₂等于？",
+    "options": [
+      "A. -8",
+      "B. 8",
+      "C. 3",
+      "D. -3"
+    ],
+    "answer": "B",
+    "difficulty": 0.4,
+    "knowledge_point_ids": [
+      "kp21_10"
+    ],
+    "explanation": "根之和为-b/a=8。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q016",
+    "stem": "已知x₁、x₂是2x²+3x-4=0的两根，则x₁x₂等于？",
+    "options": [
+      "A. -2",
+      "B. 2",
+      "C. -4",
+      "D. 4"
+    ],
+    "answer": "A",
+    "difficulty": 0.45,
+    "knowledge_point_ids": [
+      "kp21_10"
+    ],
+    "explanation": "根之积为c/a=-4/2=-2。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q017",
+    "stem": "解方程(x+2)²=11，最直接的方法是？",
+    "options": [
+      "A. 直接开平方法",
+      "B. 公式法",
+      "C. 配方法",
+      "D. 根与系数关系"
+    ],
+    "answer": "A",
+    "difficulty": 0.3,
+    "knowledge_point_ids": [
+      "kp21_11",
+      "kp21_05"
+    ],
+    "explanation": "方程已是完全平方等于常数的形式。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q018",
+    "stem": "解方程x²-9x=0，优先选择？",
+    "options": [
+      "A. 因式分解法",
+      "B. 配方法",
+      "C. 公式法",
+      "D. 换元法"
+    ],
+    "answer": "A",
+    "difficulty": 0.3,
+    "knowledge_point_ids": [
+      "kp21_11",
+      "kp21_09"
+    ],
+    "explanation": "提取公因式x即可。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q019",
+    "stem": "一个长方形宽为x，长比宽多3，面积为40。应列方程？",
+    "options": [
+      "A. x(x+3)=40",
+      "B. x+x+3=40",
+      "C. 3x=40",
+      "D. x(x-3)=40"
+    ],
+    "answer": "A",
+    "difficulty": 0.45,
+    "knowledge_point_ids": [
+      "kp21_12",
+      "kp21_13"
+    ],
+    "explanation": "面积=宽×长=x(x+3)。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q020",
+    "stem": "某数量为100，连续两期按相同增长率x增长后为121，应列方程？",
+    "options": [
+      "A. 100(1+x)=121",
+      "B. 100(1+x)²=121",
+      "C. 100x²=121",
+      "D. 100(1-x)²=121"
+    ],
+    "answer": "B",
+    "difficulty": 0.55,
+    "knowledge_point_ids": [
+      "kp21_12",
+      "kp21_14"
+    ],
+    "explanation": "连续两期增长使用100(1+x)²。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q021",
+    "stem": "有x支队伍进行单循环比赛，共进行45场，应列方程？",
+    "options": [
+      "A. x(x-1)=45",
+      "B. x(x-1)/2=45",
+      "C. x(x+1)/2=45",
+      "D. x²=45"
+    ],
+    "answer": "B",
+    "difficulty": 0.6,
+    "knowledge_point_ids": [
+      "kp21_12",
+      "kp21_15"
+    ],
+    "explanation": "每两队比赛一场，组合数为x(x-1)/2。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q022",
+    "stem": "某几何问题解得长度x=6或x=-2，实际长度应取？",
+    "options": [
+      "A. 6",
+      "B. -2",
+      "C. 两个都取",
+      "D. 两个都舍"
+    ],
+    "answer": "A",
+    "difficulty": 0.25,
+    "knowledge_point_ids": [
+      "kp21_16"
+    ],
+    "explanation": "长度不能为负数。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q023",
+    "stem": "增长率方程解得x=0.1或x=-2.1，题意说明为增长，应取？",
+    "options": [
+      "A. 0.1",
+      "B. -2.1",
+      "C. 都取",
+      "D. 都舍"
+    ],
+    "answer": "A",
+    "difficulty": 0.4,
+    "knowledge_point_ids": [
+      "kp21_14",
+      "kp21_16"
+    ],
+    "explanation": "增长率应符合题意和可行范围。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  },
+  {
+    "id": "q024",
+    "stem": "方程(x²-3x)²-5(x²-3x)+6=0适合先采用？",
+    "options": [
+      "A. 设y=x²-3x换元",
+      "B. 直接开平",
+      "C. 根与系数关系",
+      "D. 只移项"
+    ],
+    "answer": "A",
+    "difficulty": 0.75,
+    "knowledge_point_ids": [
+      "kp21_17",
+      "kp21_11"
+    ],
+    "explanation": "重复整体x²-3x可设为y，先解关于y的二次方程。",
+    "source": "练习册第21章知识点结构",
+    "adaptation": "依据所附资料的知识结构重新编写，非原题逐字复制"
+  }
+]
