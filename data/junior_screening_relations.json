@@ -1,0 +1,18 @@
+[
+  {"source":"j7_num","target":"j7_expr","type":"prerequisite"},
+  {"source":"j7_expr","target":"j7_eq","type":"prerequisite"},
+  {"source":"j7_eq","target":"j7_ineq","type":"related"},
+  {"source":"j7_coord","target":"j8_linear","type":"prerequisite"},
+  {"source":"j7_line","target":"j8_triangle","type":"prerequisite"},
+  {"source":"j8_root","target":"j8_triangle","type":"related"},
+  {"source":"j7_expr","target":"j8_factor","type":"prerequisite"},
+  {"source":"j8_factor","target":"j9_quadratic_eq","type":"prerequisite"},
+  {"source":"j8_linear","target":"j9_inverse","type":"related"},
+  {"source":"j8_triangle","target":"j9_similarity","type":"prerequisite"},
+  {"source":"j9_similarity","target":"j9_trig","type":"prerequisite"},
+  {"source":"j8_triangle","target":"j9_circle","type":"prerequisite"},
+  {"source":"j7_data","target":"j8_stats","type":"prerequisite"},
+  {"source":"j8_stats","target":"j9_probability","type":"related"},
+  {"source":"j8_linear","target":"j9_quadratic_fn","type":"prerequisite"},
+  {"source":"j9_quadratic_eq","target":"j9_quadratic_fn","type":"related"}
+]

@@ -1,0 +1,2 @@
+# Only required for extracting text from uploaded PDF files.
+pypdf>=5.0,<7

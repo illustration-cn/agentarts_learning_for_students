@@ -15,9 +15,19 @@ DB_PATH = ROOT / "learning_demo.db"
 def _read(name):
     return json.loads((DATA / name).read_text(encoding="utf-8"))
 
-KNOWLEDGE = _read("knowledge_points.json")
-RELATIONS = _read("relations.json")
-QUESTIONS = _read("questions.json")
+CHAPTER21_KNOWLEDGE = _read("knowledge_points.json")
+for point in CHAPTER21_KNOWLEDGE:
+    point.setdefault("grade", 9)
+    point.setdefault("domain", "方程与不等式")
+SCREENING_KNOWLEDGE = _read("junior_screening_knowledge_points.json")
+KNOWLEDGE = SCREENING_KNOWLEDGE + CHAPTER21_KNOWLEDGE
+RELATIONS = _read("junior_screening_relations.json") + _read("relations.json")
+CHAPTER21_QUESTIONS = _read("questions.json")
+for question in CHAPTER21_QUESTIONS:
+    question.setdefault("grade", 9)
+    question.setdefault("domain", "方程与不等式")
+    question.setdefault("screening", False)
+QUESTIONS = _read("junior_screening_questions.json") + CHAPTER21_QUESTIONS
 CURRICULUM = _read("curriculum.json")
 KP_BY_ID = {x["id"]: x for x in KNOWLEDGE}
 QUESTION_BY_ID = {x["id"]: x for x in QUESTIONS}
@@ -33,7 +43,8 @@ def init_db():
         db.executescript("""
         CREATE TABLE IF NOT EXISTS sessions (
           id TEXT PRIMARY KEY, student_id TEXT NOT NULL, status TEXT NOT NULL,
-          max_questions INTEGER NOT NULL, created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+          max_questions INTEGER NOT NULL, scope TEXT NOT NULL DEFAULT 'junior_all',
+          created_at TEXT DEFAULT CURRENT_TIMESTAMP,
           completed_at TEXT
         );
         CREATE TABLE IF NOT EXISTS mastery (
@@ -48,6 +59,9 @@ def init_db():
           UNIQUE(session_id, question_id), FOREIGN KEY(session_id) REFERENCES sessions(id)
         );
         """)
+        columns = {row[1] for row in db.execute("PRAGMA table_info(sessions)")}
+        if "scope" not in columns:
+            db.execute("ALTER TABLE sessions ADD COLUMN scope TEXT NOT NULL DEFAULT 'chapter21'")
 
 def public_question(q):
     if not q: return None
@@ -76,13 +90,24 @@ def graph_for_student(student_id="demo-student"):
         nodes.append({**kp,"probability":p,"attempts":n,"status":mastery_status(p,n)})
     return {"nodes":nodes,"edges":RELATIONS}
 
-def start_session(student_id="demo-student", max_questions=10):
-    max_questions=max(5,min(int(max_questions),20)); sid=uuid.uuid4().hex
+def questions_for_scope(scope):
+    if scope == "chapter21":
+        return CHAPTER21_QUESTIONS
+    if scope in {"grade7", "grade8", "grade9"}:
+        grade = int(scope[-1])
+        return [q for q in QUESTIONS if q.get("screening") and q.get("grade") == grade]
+    return [q for q in QUESTIONS if q.get("screening")]
+
+
+def start_session(student_id="demo-student", max_questions=18, scope="junior_all"):
+    scope = scope if scope in {"junior_all", "grade7", "grade8", "grade9", "chapter21"} else "junior_all"
+    pool = questions_for_scope(scope)
+    max_questions=max(5,min(int(max_questions),len(pool),24)); sid=uuid.uuid4().hex
     with closing(connect()) as db:
-        db.execute("INSERT INTO sessions(id,student_id,status,max_questions) VALUES(?,?,?,?)",(sid,student_id,"active",max_questions))
+        db.execute("INSERT INTO sessions(id,student_id,status,max_questions,scope) VALUES(?,?,?,?,?)",(sid,student_id,"active",max_questions,scope))
         mastery=mastery_map(db,student_id)
-        next_q=select_next_question(QUESTIONS,mastery,set(),KP_BY_ID)
-    return {"session_id":sid,"student_id":student_id,"max_questions":max_questions,"question":public_question(next_q)}
+        next_q=select_next_question(pool,mastery,set(),KP_BY_ID)
+    return {"session_id":sid,"student_id":student_id,"scope":scope,"max_questions":max_questions,"question":public_question(next_q)}
 
 def submit_answer(session_id, question_id, answer):
     with closing(connect()) as db:
@@ -104,8 +129,9 @@ def submit_answer(session_id, question_id, answer):
         db.execute("INSERT INTO attempts(session_id,question_id,answer,correct,audit_json) VALUES(?,?,?,?,?)",(session_id,question_id,str(answer),int(correct),json.dumps(audits,ensure_ascii=False)))
         done_count=db.execute("SELECT COUNT(*) FROM attempts WHERE session_id=?",(session_id,)).fetchone()[0]
         attempted=attempted_ids(db,session_id); mastery=mastery_map(db,session["student_id"])
+        pool=questions_for_scope(session["scope"])
         completed=done_count>=session["max_questions"]
-        next_q=None if completed else select_next_question(QUESTIONS,mastery,attempted,KP_BY_ID)
+        next_q=None if completed else select_next_question(pool,mastery,attempted,KP_BY_ID)
         if not next_q: completed=True
         if completed: db.execute("UPDATE sessions SET status='completed',completed_at=CURRENT_TIMESTAMP WHERE id=?",(session_id,))
     return {"correct":correct,"expected_answer":q["answer"],"explanation":q["explanation"],"updates":audits,
@@ -116,8 +142,10 @@ def session_report(session_id):
         session=db.execute("SELECT * FROM sessions WHERE id=?",(session_id,)).fetchone()
         if not session: raise ValueError("session not found")
         stats=db.execute("SELECT COUNT(*) n,COALESCE(SUM(correct),0) c FROM attempts WHERE session_id=?",(session_id,)).fetchone()
+        question_ids=[row[0] for row in db.execute("SELECT question_id FROM attempts WHERE session_id=?",(session_id,)).fetchall()]
     graph=graph_for_student(session["student_id"])
-    assessed=[n for n in graph["nodes"] if n["attempts"]>0]
+    current_kp_ids={kp_id for question_id in question_ids for kp_id in QUESTION_BY_ID[question_id]["knowledge_point_ids"]}
+    assessed=[n for n in graph["nodes"] if n["id"] in current_kp_ids]
     assessed.sort(key=lambda n:n["probability"])
     return {"session":dict(session),"answered":stats["n"],"correct":stats["c"],"accuracy":(stats["c"]/stats["n"] if stats["n"] else 0),
       "weak_points":[{"id":n["id"],"name":n["name"],"probability":n["probability"],"status":n["status"]} for n in assessed[:5]],"graph":graph}

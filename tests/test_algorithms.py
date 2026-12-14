@@ -21,9 +21,16 @@ class DataTests(unittest.TestCase):
         for q in store.QUESTIONS:
             self.assertTrue(set(q["knowledge_point_ids"]) <= ids)
             self.assertIn(q["answer"],[x[0] for x in q["options"]])
+        for relation in store.RELATIONS:
+            self.assertIn(relation["source"],ids)
+            self.assertIn(relation["target"],ids)
     def test_adaptive_returns_unattempted(self):
         q=select_next_question(store.QUESTIONS,{},{"q001"},store.KP_BY_ID)
         self.assertIsNotNone(q); self.assertNotEqual(q["id"],"q001")
+    def test_whole_junior_scope_covers_all_grades(self):
+        pool=store.questions_for_scope("junior_all")
+        self.assertEqual({q["grade"] for q in pool},{7,8,9})
+        self.assertGreaterEqual(len(pool),20)
 
 class IntegrationTests(unittest.TestCase):
     def setUp(self):

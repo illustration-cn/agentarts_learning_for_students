@@ -1,0 +1,6 @@
+# Install this file in a dedicated Python 3.11 environment.
+# PP-StructureV3 performs layout, Chinese OCR, table and formula recognition.
+paddlepaddle==3.2.2  # 3.3.x CPU oneDNN has a PIR ArrayAttribute regression
+paddleocr[doc-parser]>=3.3,<4
+pypdf>=5,<7
+

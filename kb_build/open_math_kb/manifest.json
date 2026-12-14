@@ -1,0 +1,17 @@
+{
+  "source": "https://libremath.cn",
+  "license": "CC BY 4.0",
+  "generated_at_upstream": "2026-12-13",
+  "source_content_version": "2026-12-13",
+  "counts": {
+    "grade7": 60,
+    "def": 89,
+    "formula": 22,
+    "model": 64,
+    "textbook": 34,
+    "theorem": 50,
+    "grade8": 94,
+    "grade9": 105
+  },
+  "missing_slugs": []
+}

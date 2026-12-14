@@ -3,3 +3,14 @@ __pycache__/
 learning_demo.db
 .env
 .coverage
+.ocr-env/
+.uvpkg/
+.uv-python/
+.uv-cache/
+.uv-bin/
+/kb_build/*
+!/kb_build/open_math_kb/
+/kb_build/open_math_kb/*
+!/kb_build/open_math_kb/*.md
+!/kb_build/open_math_kb/manifest.json
+ocr_models/
